@@ -52,6 +52,7 @@ $boost=3,site=modernescpp.com
 $boost=3,site=studyplan.dev
 $boost=3,site=rosettacode.org
 $boost=3,site=tldp.org
+$boost=1,site=command-not-found.com
 
 /docs/$boost=3
 /documentation/$boost=3
